@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SortingApp.Tests/SortingApp.Tests.csproj" />
+  <Project Path="SortingApp/SortingApp.csproj" />
+</Solution>
